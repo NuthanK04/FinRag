@@ -1,7 +1,9 @@
-cat > app/main.py <<'EOF'
 from fastapi import FastAPI
+
 from app.api.chat import router as chat_router
+from app.api.rag import router as rag_router
 from app.core.config import settings
+
 
 app = FastAPI(
     title="FinRAG API",
@@ -10,19 +12,23 @@ app = FastAPI(
 )
 
 app.include_router(chat_router)
+app.include_router(rag_router)
+
 
 @app.get("/")
 def root():
+
     return {
         "message": "Welcome to FinRAG API",
         "version": settings.APP_VERSION,
         "status": "running"
     }
 
+
 @app.get("/health")
 def health_check():
+
     return {
         "status": "healthy",
         "service": "FinRAG Backend"
     }
-EOF
