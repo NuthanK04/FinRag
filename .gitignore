@@ -17,8 +17,10 @@ dist/
 # Local data
 datasets/raw/
 datasets/processed/
+datasets/backups/
 qdrant_storage/
 qdrant_backup*/
+*.dump
 
 # macOS
 .DS_Store
