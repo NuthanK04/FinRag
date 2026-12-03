@@ -18,6 +18,7 @@ dist/
 datasets/raw/
 datasets/processed/
 qdrant_storage/
+qdrant_backup*/
 
 # macOS
 .DS_Store
