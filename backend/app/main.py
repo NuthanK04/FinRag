@@ -2,6 +2,7 @@ from fastapi import FastAPI
 
 from app.api.chat import router as chat_router
 from app.api.rag import router as rag_router
+from app.api.financial import router as financial_router
 from app.core.config import settings
 
 
@@ -13,6 +14,7 @@ app = FastAPI(
 
 app.include_router(chat_router)
 app.include_router(rag_router)
+app.include_router(financial_router)
 
 
 @app.get("/")
