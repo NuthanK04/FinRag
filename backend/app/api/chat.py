@@ -1,17 +1,22 @@
+
 import httpx
 
 from fastapi import APIRouter, HTTPException
+
 from app.models.chat import ChatRequest, ChatResponse
 from app.services.llm_service import llm_service
 from app.core.config import settings
+
 
 router = APIRouter(
     prefix="/api/v1",
     tags=["AI Chat"]
 )
 
+
 @router.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
+
     try:
         answer = await llm_service.generate_response(
             request.question
@@ -26,7 +31,7 @@ async def chat(request: ChatRequest):
     except httpx.TimeoutException:
         raise HTTPException(
             status_code=504,
-            detail="LLM response timed out."
+            detail="The LLM took too long to respond."
         )
 
     except httpx.ConnectError:
