@@ -28,6 +28,35 @@ class ConsistencyChecker:
 
             metrics[name] = value
 
+        required = [
+            "current_assets",
+            "non_current_assets",
+            "total_assets",
+            "total_equity",
+            "current_liabilities",
+            "non_current_liabilities"
+        ]
+
+        if company == "Tech Mahindra":
+            required.append("suspense_account")
+
+        missing = [
+            metric for metric in required
+            if metric not in metrics
+        ]
+
+        if missing:
+            return {
+                "company": company,
+                "financial_year": financial_year,
+                "missing_metrics": missing,
+                "valid": False
+            }
+
+        suspense = metrics.get(
+            "suspense_account", Decimal("0")
+        )
+
         checks = {
             "assets_reconciliation": (
                 metrics["current_assets"]
@@ -39,6 +68,7 @@ class ConsistencyChecker:
                 metrics["total_equity"]
                 + metrics["current_liabilities"]
                 + metrics["non_current_liabilities"]
+                + suspense
                 == metrics["total_assets"]
             )
         }

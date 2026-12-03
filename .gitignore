@@ -27,3 +27,6 @@ qdrant_backup*/
 
 # IDE
 .vscode/
+
+# Backup files
+*.bak
