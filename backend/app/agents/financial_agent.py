@@ -31,7 +31,7 @@ class FinancialAgent:
 
         def finish(status):
             unique = {(s['company'], s['financial_year'], s['metric'], s['source'], s['page']): s for s in sources}
-            return {'financial_results': results, 'sources': list(unique.values()), 'warnings': warnings, 'errors': errors, 'completed_agents': ['financial'], 'execution_trace': [{'agent': 'financial', 'status': status, 'result_count': len(results), 'duration_ms': round((perf_counter()-start)*1000, 2)}]}
+            return {'financial_results': results, 'sources': [{**s, 'source_id': f'F{i}'} for i, s in enumerate(unique.values(), 1)], 'warnings': warnings, 'errors': errors, 'completed_agents': ['financial'], 'execution_trace': [{'agent': 'financial', 'status': status, 'result_count': len(results), 'duration_ms': round((perf_counter()-start)*1000, 2)}]}
 
         if not companies:
             warnings.append('A company must be specified for verified financial analysis.')
