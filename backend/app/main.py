@@ -1,3 +1,4 @@
+from app.api.agent import router as agent_router
 from fastapi import FastAPI
 
 from app.api.chat import router as chat_router
@@ -34,3 +35,5 @@ def health_check():
         "status": "healthy",
         "service": "FinRAG Backend"
     }
+
+app.include_router(agent_router)

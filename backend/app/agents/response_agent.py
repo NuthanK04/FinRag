@@ -1,3 +1,4 @@
+import logging
 from time import perf_counter
 
 import httpx
@@ -121,6 +122,7 @@ Focus on the user's qualitative research and risk questions.
 
             except Exception as exc:
 
+                logging.getLogger(__name__).exception("Qualitative generation failed")
                 warnings.append(
                     f"Qualitative analysis unavailable: "
                     f"{type(exc).__name__}"

@@ -31,7 +31,7 @@ qdrant_backup*/
 # Backup files
 *.bak*
 *.save
-*.pre_reliability
+*.pre_*
 backend/backups/
 # Python testing artifacts
 .pytest_cache/

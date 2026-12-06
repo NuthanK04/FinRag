@@ -1,3 +1,4 @@
+import logging
 import json
 import re
 
@@ -154,7 +155,9 @@ Rules:
             response.json()["message"]["content"]
         )
 
-        return self.format_findings(data, evidence)
+        result = self.format_findings(data, evidence)
+        logging.getLogger(__name__).warning("Generated findings: %s; Accepted findings: %s", len(data.get("findings", [])), len(result.splitlines()))
+        return result
 
 
 structured_generator = StructuredGenerator()
