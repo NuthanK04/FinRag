@@ -1,3 +1,4 @@
+from app.agents.evidence_fallback import evidence_fallback
 from time import perf_counter
 
 from app.agents.response_agent import response_agent
@@ -138,6 +139,19 @@ class ResponseGuard:
                     f"{type(exc).__name__}"
                 )
 
+        fallback = evidence_fallback.generate(state)
+
+        if fallback:
+            sections = [financial_section] if financial_section else []
+            sections.append("## Research and Risk Analysis\n\n" + fallback)
+            candidate = "\n\n".join(sections)
+            check = response_validator.validate({**state, "answer": candidate})
+            if check["valid"]:
+                warnings.append("LLM synthesis unavailable. Showing retrieved evidence excerpts instead.")
+                all_warnings = list(dict.fromkeys(state.get("warnings", []) + warnings))
+                candidate += "\n\n## Limitations\n\n" + "\n".join("- " + w for w in all_warnings)
+                return finish(candidate, "partial", True)
+
         warnings.append(
             "Qualitative analysis omitted because "
             "response validation failed."
@@ -159,7 +173,8 @@ class ResponseGuard:
 
             final_check = response_validator.validate({
                 **state,
-                "answer": answer
+                "answer": answer,
+                "selected_agents": ["financial"]
             })
 
             if final_check["valid"]:

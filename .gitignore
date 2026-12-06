@@ -29,7 +29,9 @@ qdrant_backup*/
 .vscode/
 
 # Backup files
-*.bak
+*.bak*
+*.save
+*.pre_reliability
 backend/backups/
 # Python testing artifacts
 .pytest_cache/

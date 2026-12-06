@@ -126,9 +126,16 @@ class ResponseValidator:
         elif set(state.get("selected_agents", [])) & {
             "research", "risk"
         }:
-            warnings.append(
-                "Qualitative analysis is unavailable"
-            )
+            evidence = context_builder.build(state)
+
+            if evidence["context"]:
+                errors.append(
+                    "Qualitative analysis missing despite available evidence"
+                )
+            else:
+                warnings.append(
+                    "Qualitative analysis is unavailable"
+                )
 
         errors[:] = list(dict.fromkeys(errors))
 
