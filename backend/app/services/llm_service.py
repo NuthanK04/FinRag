@@ -1,5 +1,5 @@
 
-import httpx
+from app.services.llm_provider import llm_provider
 
 from app.core.config import settings
 
@@ -25,7 +25,7 @@ class LLMService:
     async def generate_response(self, question: str) -> str:
 
         payload = {
-            "model": settings.LLM_MODEL,
+            "model": llm_provider.model,
             "messages": [
                 {
                     "role": "system",
@@ -43,20 +43,8 @@ class LLMService:
             }
         }
 
-        async with httpx.AsyncClient(
-            timeout=180.0
-        ) as client:
+        return await llm_provider.generate(payload)
 
-            response = await client.post(
-                f"{settings.OLLAMA_BASE_URL}/api/chat",
-                json=payload
-            )
-
-            response.raise_for_status()
-
-            data = response.json()
-
-            return data["message"]["content"]
 
 
 llm_service = LLMService()

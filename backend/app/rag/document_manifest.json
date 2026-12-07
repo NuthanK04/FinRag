@@ -1,0 +1,47 @@
+[
+  {
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "filename": "TCS-annual-report-2024-2025.pdf",
+    "page_count": 336,
+    "size_bytes": 23905717,
+    "sha256": "62ace414871697ed4c7ef34fd235fc3c89ed6208a30afe5ff2e49b5260fd8a57",
+    "document_type": "annual_report"
+  },
+  {
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "filename": "Wipro-Annual-report-2024-2025.pdf",
+    "page_count": 520,
+    "size_bytes": 17826210,
+    "sha256": "316951a35fc3355bea8bcdd1d90c55d8ed1eb3fc0d5adef1172e81820893fac8",
+    "document_type": "annual_report"
+  },
+  {
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "filename": "Infosys-annual-report-2024-2025.pdf",
+    "page_count": 369,
+    "size_bytes": 7010611,
+    "sha256": "a2b9acdfbe79586ffdbe1780c4f14e5b2630743a4c81ee626f812f4c2fff1b44",
+    "document_type": "annual_report"
+  },
+  {
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "filename": "HCL-Annual-Report-2025-2026.pdf",
+    "page_count": 462,
+    "size_bytes": 15912807,
+    "sha256": "1490168ab7996c0dc37e465333a801877a58cd6d83ae8c3e3b13fafaf0ea2ad0",
+    "document_type": "annual_report"
+  },
+  {
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "filename": "TechMahindra-annual-report-2025-2026.pdf",
+    "page_count": 683,
+    "size_bytes": 14652613,
+    "sha256": "a71fea4f438b5b91c688f47276dae6a9a9a685fa80e6fa39805f1fa473fbf722",
+    "document_type": "annual_report"
+  }
+]

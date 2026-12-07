@@ -53,3 +53,6 @@ datasets/backups/
 datasets/archive/
 datasets/processed/
 *.pre_documents
+
+# Backup files
+*.bak

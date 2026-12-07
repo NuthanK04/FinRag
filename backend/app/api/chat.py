@@ -5,7 +5,7 @@ from fastapi import APIRouter, HTTPException
 
 from app.models.chat import ChatRequest, ChatResponse
 from app.services.llm_service import llm_service
-from app.core.config import settings
+from app.services.llm_provider import llm_provider
 
 
 router = APIRouter(
@@ -25,7 +25,7 @@ async def chat(request: ChatRequest):
         return ChatResponse(
             question=request.question,
             answer=answer,
-            model=settings.LLM_MODEL
+            model=llm_provider.model
         )
 
     except httpx.TimeoutException:
@@ -37,11 +37,11 @@ async def chat(request: ChatRequest):
     except httpx.ConnectError:
         raise HTTPException(
             status_code=503,
-            detail="Ollama server is not running."
+            detail="The configured LLM provider is unavailable."
         )
 
     except httpx.HTTPError:
         raise HTTPException(
             status_code=502,
-            detail="Unable to communicate with Ollama."
+            detail="Unable to communicate with the LLM provider."
         )

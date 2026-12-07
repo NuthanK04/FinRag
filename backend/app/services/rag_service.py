@@ -1,5 +1,5 @@
 import asyncio
-import httpx
+from app.services.llm_provider import llm_provider
 
 from app.core.config import settings
 from app.rag.hybrid_retriever import hybrid_retriever
@@ -92,7 +92,7 @@ class RAGService:
                 "query_analysis": analysis,
                 "sources": [],
                 "missing_documents": missing,
-                "model": settings.LLM_MODEL
+                "model": llm_provider.model
             }
 
         context_parts = []
@@ -169,36 +169,19 @@ Provide a clear, concise financial answer with citations.
 If reports cover different periods, disclose that limitation.
 """
 
-        async with httpx.AsyncClient(
-            timeout=300.0
-        ) as client:
-
-            response = await client.post(
-                f"{settings.OLLAMA_BASE_URL}/api/chat",
-                json={
-                    "model": settings.LLM_MODEL,
-                    "messages": [
-                        {
-                            "role": "system",
-                            "content": system_prompt
-                        },
-                        {
-                            "role": "user",
-                            "content": user_prompt
-                        }
-                    ],
-                    "stream": False,
-                    "options": {
-                        "temperature": 0.1,
-                        "num_ctx": 16384,
-                        "num_predict": 1024
-                    }
-                }
-            )
-
-            response.raise_for_status()
-
-            answer = response.json()["message"]["content"]
+        answer = await llm_provider.generate({
+            "model": llm_provider.model,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt}
+            ],
+            "stream": False,
+            "options": {
+                "temperature": 0.1,
+                "num_ctx": 16384,
+                "num_predict": 1024
+            }
+        })
 
         return {
             "question": question,
@@ -206,7 +189,7 @@ If reports cover different periods, disclose that limitation.
             "query_analysis": analysis,
             "sources": sources,
             "missing_documents": missing,
-            "model": settings.LLM_MODEL
+            "model": llm_provider.model
         }
 
 

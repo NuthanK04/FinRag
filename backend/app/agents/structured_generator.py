@@ -2,7 +2,7 @@ import logging
 import json
 import re
 
-import httpx
+from app.services.llm_provider import llm_provider
 
 from app.core.config import settings
 
@@ -156,20 +156,8 @@ Rules:
             }
         }
 
-        async with httpx.AsyncClient(
-            timeout=300.0
-        ) as client:
-
-            response = await client.post(
-                f"{settings.OLLAMA_BASE_URL}/api/chat",
-                json=payload
-            )
-
-            response.raise_for_status()
-
-        data = json.loads(
-            response.json()["message"]["content"]
-        )
+        content = await llm_provider.generate(payload)
+        data = json.loads(content)
 
         result = self.format_findings(data, evidence)
         logging.getLogger(__name__).warning("Generated findings: %s; Accepted findings: %s", len(data.get("findings", [])), len(result.splitlines()))
