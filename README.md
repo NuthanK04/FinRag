@@ -10,6 +10,14 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-blue)
 ![Qdrant](https://img.shields.io/badge/Qdrant-Vector_Search-red)
 
+## Live Demo
+
+- **Frontend:** [Launch FinRAG](https://finrag-rho.vercel.app/)
+- **Backend:** [FastAPI service](https://finrag-v6q7.onrender.com/)
+- **API documentation:** [Swagger UI](https://finrag-v6q7.onrender.com/docs)
+
+The hosted demo is under final acceptance testing. Free-tier cold starts may delay the first request.
+
 ## Overview
 
 FinRAG is an agentic financial intelligence platform that transforms corporate annual reports into searchable, evidence-grounded financial insights.
@@ -66,11 +74,13 @@ The platform combines multi-agent orchestration, hybrid retrieval-augmented gene
 | Visualization | Recharts |
 | Backend | FastAPI, Python, Pydantic |
 | Agent Orchestration | LangGraph |
-| LLM | Qwen 2.5 7B |
-| Embeddings | BGE-M3 |
-| Model Runtime | Ollama |
-| Database | PostgreSQL, SQLAlchemy |
-| Vector Storage | Qdrant |
+| LLM | Gemini (cloud), Qwen 2.5 7B (local) |
+| Embeddings | Cloudflare Workers AI BGE-M3 (cloud), BGE-M3 (local) |
+| Model Runtime | Gemini API, Cloudflare Workers AI, Ollama |
+| Database | Neon PostgreSQL, SQLAlchemy |
+| Vector Storage | Qdrant Cloud / local Qdrant |
+| Document Storage | Supabase private storage / local PDFs |
+| Hosting | Vercel, Render |
 | Retrieval | BM25, Dense Search, RRF |
 | PDF Processing | PyMuPDF, PDFPlumber |
 | Integration | Model Context Protocol |
@@ -135,6 +145,8 @@ This result applies to the defined financial benchmark and does not represent ov
 
 ### Setup
 
+Copy `backend/.env.example` to `backend/.env` and fill in your own credentials. Configure `frontend/.env.local` with `FINRAG_API_URL=http://127.0.0.1:8000` and the matching `FINRAG_API_KEY`. Do not commit either file.
+
 1. Install backend dependencies from requirements.txt.
 2. Configure backend and frontend environment variables.
 3. Initialize PostgreSQL and prepare the annual report dataset.
@@ -162,8 +174,22 @@ This result applies to the defined financial benchmark and does not represent ov
 
 ## Deployment Status
 
-Local development and containerization are implemented.
-Cloud infrastructure and production deployment are planned.
+The frontend is hosted on Vercel and the FastAPI backend on Render. Cloud services include Neon PostgreSQL, Qdrant Cloud, Gemini, Cloudflare Workers AI and Supabase Storage.
+
+### Deployment instructions
+
+1. Configure the backend using `backend/.env.example` as a template. Set `LLM_PROVIDER=gemini` and `EMBEDDING_PROVIDER=cloudflare` for cloud operation, and configure the database, vector store and private document storage credentials.
+2. Deploy the backend on Render using the Docker runtime, `backend` as the root directory, and `/health` as the health check path.
+3. Import the repository into Vercel with `frontend` as the root directory and Next.js as the framework. Use `npm ci` and `npm run build`; retain the default output directory.
+4. Set server-side `FINRAG_API_URL` to the backend URL and `FINRAG_API_KEY` to the matching backend authentication key. Never prefix the key with `NEXT_PUBLIC_` or commit credentials.
+5. Verify financial queries, research responses, citations and PDF range streaming before public release.
+
+### Operational limitations
+
+- Free-tier hosting can sleep, throttle requests or exhaust quotas; zero cost and uninterrupted availability are not guaranteed.
+- Public-demo quota protection and credential hygiene require final review before broad distribution.
+- Confirm annual report redistribution permissions before enabling public PDF access.
+- AI-generated findings require independent verification. Citation checks do not guarantee semantic correctness.
 
 ## Disclaimer
 
