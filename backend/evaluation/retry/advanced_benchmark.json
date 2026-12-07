@@ -1,0 +1,42 @@
+[
+  {
+    "id": "RAG-005",
+    "category": "research",
+    "question": "Explain the future growth opportunities of TCS using its FY 2024-25 annual report.",
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-010",
+    "category": "research",
+    "question": "Explain the future growth opportunities of Infosys using its FY 2024-25 annual report.",
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-015",
+    "category": "research",
+    "question": "Explain the future growth opportunities of Wipro using its FY 2024-25 annual report.",
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-020",
+    "category": "research",
+    "question": "Explain the future growth opportunities of HCLTech using its FY 2025-26 annual report.",
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-025",
+    "category": "research",
+    "question": "Explain the future growth opportunities of Tech Mahindra using its FY 2025-26 annual report.",
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  }
+]

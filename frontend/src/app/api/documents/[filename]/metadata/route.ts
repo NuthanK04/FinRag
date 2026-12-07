@@ -1,3 +1,4 @@
+import { backendFetch } from "@/lib/server/backend-fetch";
 import { NextResponse } from "next/server";
 
 export async function GET(
@@ -8,7 +9,7 @@ export async function GET(
     const { filename } = await params;
     const base = process.env.FINRAG_API_URL ?? "http://127.0.0.1:8000";
 
-    const response = await fetch(
+    const response = await backendFetch(
       `${base}/api/v1/documents/${encodeURIComponent(filename)}/metadata`,
       { cache: "no-store" }
     );

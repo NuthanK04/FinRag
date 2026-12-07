@@ -40,3 +40,7 @@ def health_check():
 app.include_router(agent_router)
 
 app.include_router(documents_router)
+
+
+from app.middleware.security import SecurityMiddleware
+app.add_middleware(SecurityMiddleware)

@@ -1,0 +1,206 @@
+{
+  "summary": {
+    "total_questions": 5,
+    "completed": 5,
+    "passed": 5,
+    "failed": 0,
+    "automated_check_pass_rate": 100.0,
+    "average_latency_seconds": 18.165
+  },
+  "results": [
+    {
+      "id": "RAG-005",
+      "category": "research",
+      "question": "Explain the future growth opportunities of TCS using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- TCS plans to build a strong pipeline of future-ready leaders to meet emerging client needs and industry trends. [R3]",
+      "sources": [
+        {
+          "source_id": "R3",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 83,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_83_7",
+          "score": 0.5605180327868853,
+          "retrieval_methods": [
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 12.834
+    },
+    {
+      "id": "RAG-010",
+      "category": "research",
+      "question": "Explain the future growth opportunities of Infosys using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Infosys is focusing on expanding margins through a comprehensive program called Project Maximus. [R1]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 73,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_73_3",
+          "score": 0.7465902391090731,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 16.321
+    },
+    {
+      "id": "RAG-015",
+      "category": "research",
+      "question": "Explain the future growth opportunities of Wipro using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Wipro sees significant growth opportunities in the Indian IT services sector due to regulatory support. [R1]\n\n## Limitations\n\n- Qualitative analysis unavailable: ValueError\n- Qualitative response regenerated after citation validation failure.",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 103,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_103_4",
+          "score": 0.6372083050552249,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 32.912
+    },
+    {
+      "id": "RAG-020",
+      "category": "research",
+      "question": "Explain the future growth opportunities of HCLTech using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- HCLTech views AI as a catalyst for growth, seeing it as a powerful tailwind that will open larger opportunities. [R4]",
+      "sources": [
+        {
+          "source_id": "R4",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 5,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_5_0",
+          "score": 0.5604292608585217,
+          "retrieval_methods": [
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 12.584
+    },
+    {
+      "id": "RAG-025",
+      "category": "research",
+      "question": "Explain the future growth opportunities of Tech Mahindra using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Tech Mahindra identifies geopolitical and socio-economic risks as potential threats to its business. [R1]\n- Tech Mahindra evaluates the impact of climate-related risks and opportunities on its financial position and performance. [R3]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 5,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_5_2",
+          "score": 0.7733118092484133,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R3",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 247,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_247_5",
+          "score": 0.6439951060175779,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 16.175
+    }
+  ]
+}

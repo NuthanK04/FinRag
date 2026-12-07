@@ -1,0 +1,1839 @@
+{
+  "summary": {
+    "total_questions": 30,
+    "completed": 30,
+    "passed": 25,
+    "failed": 5,
+    "automated_check_pass_rate": 83.33,
+    "average_latency_seconds": 33.68
+  },
+  "results": [
+    {
+      "id": "RAG-001",
+      "category": "research",
+      "question": "Explain the business strategy of TCS using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- TCS focuses on technology modernization and transformation, including cloud migration and data estate modernization. [R1]\n- TCS emphasizes customer-centricity in its strategy, investing in research and innovation to address new business opportunities. [R2]\n- TCS recognizes the need for businesses to adapt to longer decision cycles and increased scrutiny on discretionary spending. [R5]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 90,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_90_0",
+          "score": 0.6933498016600335,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R2",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 82,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_82_1",
+          "score": 0.6306092587496205,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R5",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 89,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_89_9",
+          "score": 0.5702427076256794,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 57.125
+    },
+    {
+      "id": "RAG-002",
+      "category": "research",
+      "question": "Explain the artificial intelligence initiatives of TCS using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Evidence excerpt: \"Gamification The process of adding games or game-like elements to any activity to enrich experiences and encourage user participation. GDPR General Data Protection Regulation, a European Union regulation for data protection and privacy. Generative AI Generative AI describes any type of artificial intelligence (AI) that is capable of generating new content, including text, images, video, audio, simulations, code or synthetic data. It involves the...\" [R1]\n- Evidence excerpt: \"In o vative AI So lu tio s o r Dru g Des ign C S as lev eraged its ex pertise in artificial intelligence to dev elop a de nov o drug design pipeline. h is innov ativ e solution utiliz es multiple proprietary enAI models, including ligand-b ased, structure-b ased, and gene ex pression profile-b ased models, to ex plore th e ast ch emical space.\" [R2]\n- Evidence excerpt: \"Talen t Man agemen t GenAI-powered tools like Interview Coach, Coding Tutors, Simulators, Content Creators, and AI communications coach have TCS enjoys a distinct competitive advantage and continued been rolled out to improve experience and efficiency in Talent success because of its best-in-class talent practices. TCS fosters Development. Initiatives like Internal Internship and Account Talent a vibrant workplace by promoting passion, lifelong...\" [R3]\n- Evidence excerpt: \"there can be changes in realization compared to a prior period, due to changes in the underlying business or geographic mix during the period. RECs/ GOs Renewable Energy Certificates / Guarantees of Origin are Energy Attribute Certificates used in different markets. Related Party Any transaction between a company and its related party involving transfer of services, resources or any Transactions obligation, regardless of whether a price is...\" [R4]\n\n## Limitations\n\n- Qualitative analysis unavailable: ValueError\n- LLM synthesis unavailable. Showing retrieved evidence excerpts instead.",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 316,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_316_4",
+          "score": 0.7250000000000001,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R2",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 32,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_32_1",
+          "score": 0.6617369727047147,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R3",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 84,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_84_8",
+          "score": 0.6571640693112467,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R4",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 319,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_319_2",
+          "score": 0.6286185588604943,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 49.82
+    },
+    {
+      "id": "RAG-003",
+      "category": "research",
+      "question": "Explain the business risks of TCS using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- TCS faces business risks from fluctuations in exchange rates. [R1]\n- TCS uses derivative instruments to hedge foreign exchange risks. [R1]\n- TCS manages risks through a holistic approach covering various types of risks. [R2]\n\n## Limitations\n\n- 3 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 272,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_272_4",
+          "score": 1.0,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R2",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 90,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_90_4",
+          "score": 0.8358277376033059,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 25.973
+    },
+    {
+      "id": "RAG-004",
+      "category": "research",
+      "question": "Explain the cybersecurity risks of TCS using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- TCS manages cybersecurity risks through its risk management policy and plan. [R4]\n\n## Limitations\n\n- 4 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R4",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 100,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_100_2",
+          "score": 0.650770212331564,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 31.151
+    },
+    {
+      "id": "RAG-005",
+      "category": "research",
+      "question": "Explain the future growth opportunities of TCS using its FY 2024-25 annual report.",
+      "passed": false,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": false
+      },
+      "answer": "## Financial Results\n\n### TCS \u2014 FY 2024-25\nStatement type: Consolidated\n- **Revenue Growth:** 5.99% [F1] [F2]\n  - Formula: (Current - Previous) / Previous * 100\n- **Net Profit Growth:** 5.85% [F3] [F4]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Assets Growth:** 9% [F5] [F6]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Equity Growth:** 4.88% [F7] [F8]\n  - Formula: (Current - Previous) / Previous * 100\n- **Operating Cash Flow Growth:** 10.31% [F9] [F10]\n  - Formula: (Current - Previous) / Previous * 100\n\n## Research and Risk Analysis\n\n- TCS plans to build a strong pipeline of future-ready leaders to meet emerging client needs and industry trends. [R3]",
+      "sources": [
+        {
+          "source_id": "F1",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 181,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F2",
+          "company": "TCS",
+          "financial_year": "2023-24",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 181,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F3",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 181,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F4",
+          "company": "TCS",
+          "financial_year": "2023-24",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 181,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F5",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 180,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F6",
+          "company": "TCS",
+          "financial_year": "2023-24",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 180,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F7",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 180,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F8",
+          "company": "TCS",
+          "financial_year": "2023-24",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 180,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F9",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 184,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F10",
+          "company": "TCS",
+          "financial_year": "2023-24",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 184,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "R3",
+          "company": "TCS",
+          "financial_year": "2024-25",
+          "source": "TCS-annual-report-2024-2025.pdf",
+          "page": 83,
+          "metric": null,
+          "chunk_id": "TCS-annual-report-2024-2025.pdf_83_7",
+          "score": 0.5605180327868853,
+          "retrieval_methods": [
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 25.129
+    },
+    {
+      "id": "RAG-006",
+      "category": "research",
+      "question": "Explain the business strategy of Infosys using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Infosys is focused on digital transformation and AI capabilities to support clients in their AI transformation. [R1]\n- Infosys is implementing a margin expansion program called Project Maximus, focusing on value-based selling, efficient pyramid, lean and automation, improving critical portfolios, and reducing indirect costs. [R5]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 71,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_71_4",
+          "score": 0.7250000000000001,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R5",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 73,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_73_3",
+          "score": 0.6364050676450355,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 36.401
+    },
+    {
+      "id": "RAG-007",
+      "category": "research",
+      "question": "Explain the artificial intelligence initiatives of Infosys using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Infosys supports innovation through the Infosys Prize and Aarohan Social Innovation Awards. [R1]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 25,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_25_7",
+          "score": 0.6488430343511451,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 33.67
+    },
+    {
+      "id": "RAG-008",
+      "category": "research",
+      "question": "Explain the business risks of Infosys using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Infosys faces risks related to economic uncertainties and inflation. [R1]\n- Infosys manages risks through a dedicated risk management program. [R1]\n- Infosys faces competition in the traditional services market. [R5]\n\n## Limitations\n\n- 3 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 123,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_123_6",
+          "score": 0.8257484812653997,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R5",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 71,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_71_4",
+          "score": 0.6737932874762809,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 28.895
+    },
+    {
+      "id": "RAG-009",
+      "category": "research",
+      "question": "Explain the cybersecurity risks of Infosys using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Infosys faces cybersecurity risks including breaches and cyber attacks. [R4]\n- The company has a robust cybersecurity strategy and framework to mitigate risks. [R4]\n- Cybersecurity risks are periodically reviewed by the Cybersecurity Risk Sub-committee. [R2]\n\n## Limitations\n\n- 5 duplicate evidence passages detected.\n- Qualitative analysis unavailable: ValueError\n- Qualitative response regenerated after citation validation failure.",
+      "sources": [
+        {
+          "source_id": "R2",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 101,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_101_1",
+          "score": 0.842025758305248,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R4",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 125,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_125_0",
+          "score": 0.7008682043762688,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 37.826
+    },
+    {
+      "id": "RAG-010",
+      "category": "research",
+      "question": "Explain the future growth opportunities of Infosys using its FY 2024-25 annual report.",
+      "passed": false,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": false
+      },
+      "answer": "## Financial Results\n\n### Infosys \u2014 FY 2024-25\nStatement type: Consolidated\n- **Revenue Growth:** 6.06% [F1] [F2]\n  - Formula: (Current - Previous) / Previous * 100\n- **Net Profit Growth:** 1.91% [F3] [F4]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Assets Growth:** 8.05% [F5] [F6]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Equity Growth:** 8.75% [F7] [F8]\n  - Formula: (Current - Previous) / Previous * 100\n- **Operating Cash Flow Growth:** 41.59% [F9] [F10]\n  - Formula: (Current - Previous) / Previous * 100\n\n## Research and Risk Analysis\n\n- Infosys is focusing on expanding margins through a comprehensive program called Project Maximus. [R1]",
+      "sources": [
+        {
+          "source_id": "F1",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 276,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F2",
+          "company": "Infosys",
+          "financial_year": "2023-24",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 276,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F3",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 276,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F4",
+          "company": "Infosys",
+          "financial_year": "2023-24",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 276,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F5",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 274,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F6",
+          "company": "Infosys",
+          "financial_year": "2023-24",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 274,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F7",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 275,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F8",
+          "company": "Infosys",
+          "financial_year": "2023-24",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 275,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F9",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 283,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F10",
+          "company": "Infosys",
+          "financial_year": "2023-24",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 283,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "R1",
+          "company": "Infosys",
+          "financial_year": "2024-25",
+          "source": "Infosys-annual-report-2024-2025.pdf",
+          "page": 73,
+          "metric": null,
+          "chunk_id": "Infosys-annual-report-2024-2025.pdf_73_3",
+          "score": 0.7465902391090731,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 32.722
+    },
+    {
+      "id": "RAG-011",
+      "category": "research",
+      "question": "Explain the business strategy of Wipro using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Wipro's strategy includes a focus on AI and cloud technology to drive innovation. [R2]\n\n## Limitations\n\n- Qualitative analysis unavailable: ValueError\n- Qualitative response regenerated after citation validation failure.",
+      "sources": [
+        {
+          "source_id": "R2",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 23,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_23_1",
+          "score": 0.7831173780487805,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 70.848
+    },
+    {
+      "id": "RAG-012",
+      "category": "research",
+      "question": "Explain the artificial intelligence initiatives of Wipro using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Wipro emphasizes the use of data and AI to drive business transformation and generate higher value. [R2]",
+      "sources": [
+        {
+          "source_id": "R2",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 6,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_6_1",
+          "score": 0.6694157741221488,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 28.448
+    },
+    {
+      "id": "RAG-013",
+      "category": "research",
+      "question": "Explain the business risks of Wipro using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Wipro has a framework and policy on cyber security and data privacy. [R4]\n\n## Limitations\n\n- 3 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R4",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 506,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_506_3",
+          "score": 0.6872827043679173,
+          "retrieval_methods": [
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 38.19
+    },
+    {
+      "id": "RAG-014",
+      "category": "research",
+      "question": "Explain the cybersecurity risks of Wipro using its FY 2024-25 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Evidence excerpt: \"guidelines/wipro-limited-remuneration-policy.pdf. There has been no change in the policy during the year. Cyber Security We affirm that the remuneration paid to Directors, Cybersecurity risk management is an integral KMP, Senior Management Personnel and other part of your Company\u2019s overall enterprise risk employees is in accordance with the remuneration management program. Your Company\u2019s cybersecurity policy of the Company. risk management...\" [K1]\n- Evidence excerpt: \"reviews and discusses the Company\u2019s cybersecurity framework and programs, the status of projects, Vigil Mechanism results from third-party assessments, and any Your Company has adopted an Ombuds process as a material cybersecurity incidents, to strengthen your channel for receiving and redressing complaints from cybersecurity posture with its Chief Information employees, Directors and other individuals associated Security Officer, Chief...\" [K2]\n- Evidence excerpt: \"REPORTING CONTEXT CORPORATE OVERVIEW PERFORMANCE AND OUTLOOK SUSTAINABILITY AT WIPRO 102 Risk Program Risk Mitigation Information and Our risk-based approach, continuously monitors and responds to cyber Cybersecurity Risk risks through a layered cybersecurity management process. This includes:\" [K3]\n- Evidence excerpt: \"the impact of threats continue to grow. As the cybersecurity risks. In addition, your Company\u2019s Board threat landscape is evolving and increasing beyond of Directors receives report, regarding cybersecurity the enterprise and there may be vulnerabilities program on need basis. in opensource software incorporated into your Compliance Management Framework Company\u2019s offerings that may make the offerings susceptible to cyberattacks. The Board has...\" [K4]\n\n## Limitations\n\n- 5 duplicate evidence passages detected.\n- Qualitative analysis unavailable: ValueError\n- LLM synthesis unavailable. Showing retrieved evidence excerpts instead.",
+      "sources": [
+        {
+          "source_id": "K1",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 108,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_108_5",
+          "score": 0.7811058038932949,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "K2",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 109,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_109_8",
+          "score": 0.7764752370916754,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "K3",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 88,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_88_0",
+          "score": 0.717741935483871,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "K4",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 109,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_109_1",
+          "score": 0.6883661684782609,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 70.88
+    },
+    {
+      "id": "RAG-015",
+      "category": "research",
+      "question": "Explain the future growth opportunities of Wipro using its FY 2024-25 annual report.",
+      "passed": false,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": false
+      },
+      "answer": "## Financial Results\n\n### Wipro \u2014 FY 2024-25\nStatement type: Consolidated\n- **Revenue Growth:** -0.75% [F1] [F2]\n  - Formula: (Current - Previous) / Previous * 100\n- **Net Profit Growth:** 18.95% [F3] [F4]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Assets Growth:** 11.67% [F5] [F6]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Equity Growth:** 10.59% [F7] [F8]\n  - Formula: (Current - Previous) / Previous * 100\n- **Operating Cash Flow Growth:** -3.85% [F9] [F10]\n  - Formula: (Current - Previous) / Previous * 100\n\n## Research and Risk Analysis\n\n- Wipro sees significant growth opportunities in the Indian IT services sector due to regulatory support. [R1]\n\n## Limitations\n\n- Qualitative analysis unavailable: ValueError\n- Qualitative response regenerated after citation validation failure.",
+      "sources": [
+        {
+          "source_id": "F1",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 272,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F2",
+          "company": "Wipro",
+          "financial_year": "2023-24",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 272,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F3",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 272,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F4",
+          "company": "Wipro",
+          "financial_year": "2023-24",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 272,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F5",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 270,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F6",
+          "company": "Wipro",
+          "financial_year": "2023-24",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 270,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F7",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 270,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F8",
+          "company": "Wipro",
+          "financial_year": "2023-24",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 270,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F9",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 276,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F10",
+          "company": "Wipro",
+          "financial_year": "2023-24",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 276,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "R1",
+          "company": "Wipro",
+          "financial_year": "2024-25",
+          "source": "Wipro-Annual-report-2024-2025.pdf",
+          "page": 103,
+          "metric": null,
+          "chunk_id": "Wipro-Annual-report-2024-2025.pdf_103_4",
+          "score": 0.6372083050552249,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 61.904
+    },
+    {
+      "id": "RAG-016",
+      "category": "research",
+      "question": "Explain the business strategy of HCLTech using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- HCLTech aims to become a preferred digital and AI partner for global enterprises. [R2]",
+      "sources": [
+        {
+          "source_id": "R2",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 94,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_94_6",
+          "score": 0.7064791781831583,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 39.093
+    },
+    {
+      "id": "RAG-017",
+      "category": "research",
+      "question": "Explain the artificial intelligence initiatives of HCLTech using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Evidence excerpt: \"\u25cf Next Generation SIEM platform onboarded that compound value across engagements and industries. for detecting and responding to dynamic and This progress is anchored in clearly defined innovation complex cyber threats by leveraging AI/ML priorities aligned with enterprise transformation trends and and behavioural analytics with speed and high its long-term strategic roadmap. accuracy. 1. Artificial Intelligence & Generative AI \u25cf Identity...\" [R1]\n- Evidence excerpt: \"ISG Provider Lens\u00ae Agentic AI Development and Deployment Services - Global, 2025 Every day, we\u2019re using AI to make around 55 million decisions intended to benefit our customers and our people. We have over 2,000 AI models feeding on approximately 157 billion data points, making CBA one HCLTech accelerates enterprise AI with its AI Force of the largest corporate users of AI in the country. platform, enabling agent lifecycle management, multi-...\" [R2]\n- Evidence excerpt: \"accountability in Responsible AI AI use) practices 10 Security Submitted inputs to Yes As requested https://www.federalregister.gov/ Considerations for National Institute documents/2026/01/08/2026-00206/ Artificial Intelligence of Standards and request-for-information-regarding- Agents Technology (NIST) security-considerations-for-artificial- intelligence-agents#open-comment\" [R3]\n- Evidence excerpt: \"We continue to invest in large-scale skill development Our innovation labs and delivery centers provide initiatives to equip our workforce with advanced AI environments for enterprises to collaborate with capabilities. By building AI literacy and fostering modern, us in developing AI and GenAI-driven blueprints. collaborative ways of working, we help enterprises They create skilling roadmaps, enhance efficiencies overcome resistance caused by...\" [R4]\n\n## Limitations\n\n- Qualitative analysis unavailable: ValueError\n- LLM synthesis unavailable. Showing retrieved evidence excerpts instead.",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 181,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_181_7",
+          "score": 0.79375,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R2",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 29,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_29_1",
+          "score": 0.6804910043041607,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R3",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 276,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_276_4",
+          "score": 0.5926429618768327,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R4",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 35,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_35_4",
+          "score": 0.5901215719063545,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 68.642
+    },
+    {
+      "id": "RAG-018",
+      "category": "research",
+      "question": "Explain the business risks of HCLTech using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- HCLTech faces operational and reputational risks related to data privacy and responsible business conduct. [R1]\n\n## Limitations\n\n- 2 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 111,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_111_2",
+          "score": 0.7250000000000001,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 47.248
+    },
+    {
+      "id": "RAG-019",
+      "category": "research",
+      "question": "Explain the cybersecurity risks of HCLTech using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- HCLTech conducts annual cybersecurity assessments and offensive security exercises to evaluate its preparedness. [R2]\n\n## Limitations\n\n- 5 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R2",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 109,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_109_8",
+          "score": 0.7250000000000001,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 38.596
+    },
+    {
+      "id": "RAG-020",
+      "category": "research",
+      "question": "Explain the future growth opportunities of HCLTech using its FY 2025-26 annual report.",
+      "passed": false,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": false
+      },
+      "answer": "## Financial Results\n\n### HCLTech \u2014 FY 2025-26\nStatement type: Consolidated\n- **Revenue Growth:** 11.18% [F1] [F2]\n  - Formula: (Current - Previous) / Previous * 100\n- **Net Profit Growth:** -4.29% [F3] [F4]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Assets Growth:** 10.15% [F5] [F6]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Equity Growth:** 7.93% [F7] [F8]\n  - Formula: (Current - Previous) / Previous * 100\n- **Operating Cash Flow Growth:** -10.27% [F9] [F10]\n  - Formula: (Current - Previous) / Previous * 100\n\n## Research and Risk Analysis\n\n- HCLTech views AI as a catalyst for growth, seeing it as a powerful tailwind that will open larger opportunities. [R4]",
+      "sources": [
+        {
+          "source_id": "F1",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 375,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F2",
+          "company": "HCLTech",
+          "financial_year": "2024-25",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 375,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F3",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 375,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F4",
+          "company": "HCLTech",
+          "financial_year": "2024-25",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 375,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F5",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 373,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F6",
+          "company": "HCLTech",
+          "financial_year": "2024-25",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 373,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F7",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 373,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F8",
+          "company": "HCLTech",
+          "financial_year": "2024-25",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 373,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F9",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 379,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F10",
+          "company": "HCLTech",
+          "financial_year": "2024-25",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 379,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "R4",
+          "company": "HCLTech",
+          "financial_year": "2025-26",
+          "source": "HCL-Annual-Report-2025-2026.pdf",
+          "page": 5,
+          "metric": null,
+          "chunk_id": "HCL-Annual-Report-2025-2026.pdf_5_0",
+          "score": 0.5604292608585217,
+          "retrieval_methods": [
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 22.428
+    },
+    {
+      "id": "RAG-021",
+      "category": "research",
+      "question": "Explain the business strategy of Tech Mahindra using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Tech Mahindra hosts an annual Analyst Day to provide detailed insights into its business performance and strategy. [R1]\n- The Board of Tech Mahindra reviews the Company\u2019s strategy and budget annually to align with its long-term vision and growth objectives. [R2]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 256,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_256_2",
+          "score": 0.7334091712688577,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R2",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 340,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_340_0",
+          "score": 0.6700895675505051,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 48.794
+    },
+    {
+      "id": "RAG-022",
+      "category": "research",
+      "question": "Explain the artificial intelligence initiatives of Tech Mahindra using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Tech Mahindra is developing proprietary AI models such as Project Indus and Project Garuda. [R1]\n- Tech Mahindra is expanding multilingual AI tutors for national education initiatives. [R1]\n- Tech Mahindra is scaling AI across various industries including education, healthcare, and enterprise automation. [R1]",
+      "sources": [
+        {
+          "source_id": "R1",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 205,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_205_1",
+          "score": 0.9312500000000001,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 34.1
+    },
+    {
+      "id": "RAG-023",
+      "category": "research",
+      "question": "Explain the business risks of Tech Mahindra using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Tech Mahindra evaluates the impact of foreign exchange rate fluctuations and mitigates these risks through derivative financial instruments. [R5]\n\n## Limitations\n\n- 2 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R5",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 514,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_514_2",
+          "score": 0.7474600306085304,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 23.353
+    },
+    {
+      "id": "RAG-024",
+      "category": "research",
+      "question": "Explain the cybersecurity risks of Tech Mahindra using its FY 2025-26 annual report.",
+      "passed": true,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": true
+      },
+      "answer": "## Research and Risk Analysis\n\n- Tech Mahindra faces cybersecurity risks including data breaches and reputational damage. [R3]\n- Tech Mahindra implements cybersecurity measures such as encryption and firewalls to mitigate risks. [R4]\n\n## Limitations\n\n- 4 duplicate evidence passages detected.",
+      "sources": [
+        {
+          "source_id": "R3",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 55,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_55_1",
+          "score": 0.69435570597166,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R4",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 60,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_60_2",
+          "score": 0.6883637132098671,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "partial",
+      "warnings": [
+        "Some requested information may be unavailable."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 29.433
+    },
+    {
+      "id": "RAG-025",
+      "category": "research",
+      "question": "Explain the future growth opportunities of Tech Mahindra using its FY 2025-26 annual report.",
+      "passed": false,
+      "checks": {
+        "answer_present": true,
+        "correct_routing": true,
+        "validation_passed": true,
+        "response_valid": true,
+        "citations_present": true,
+        "citation_ids_valid": true,
+        "source_metadata_valid": false
+      },
+      "answer": "## Financial Results\n\n### Tech Mahindra \u2014 FY 2025-26\nStatement type: Consolidated\n- **Revenue Growth:** 7.22% [F1] [F2]\n  - Formula: (Current - Previous) / Previous * 100\n- **Net Profit Growth:** 12.99% [F3] [F4]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Assets Growth:** 10.96% [F5] [F6]\n  - Formula: (Current - Previous) / Previous * 100\n- **Total Equity Growth:** 8.22% [F7] [F8]\n  - Formula: (Current - Previous) / Previous * 100\n- **Operating Cash Flow Growth:** 6.68% [F9] [F10]\n  - Formula: (Current - Previous) / Previous * 100\n\n## Research and Risk Analysis\n\n- Tech Mahindra identifies geopolitical and socio-economic risks as potential threats to its business. [R1]\n- Tech Mahindra evaluates the impact of climate-related risks and opportunities on its financial position and performance. [R3]",
+      "sources": [
+        {
+          "source_id": "F1",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 555,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F2",
+          "company": "Tech Mahindra",
+          "financial_year": "2024-25",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 555,
+          "metric": "revenue",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F3",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 555,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F4",
+          "company": "Tech Mahindra",
+          "financial_year": "2024-25",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 555,
+          "metric": "net_profit",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F5",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 554,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F6",
+          "company": "Tech Mahindra",
+          "financial_year": "2024-25",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 554,
+          "metric": "total_assets",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F7",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 554,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F8",
+          "company": "Tech Mahindra",
+          "financial_year": "2024-25",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 554,
+          "metric": "total_equity",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F9",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 556,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "F10",
+          "company": "Tech Mahindra",
+          "financial_year": "2024-25",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 556,
+          "metric": "operating_cash_flow",
+          "chunk_id": null,
+          "score": null,
+          "retrieval_methods": []
+        },
+        {
+          "source_id": "R1",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 5,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_5_2",
+          "score": 0.7733118092484133,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        },
+        {
+          "source_id": "R3",
+          "company": "Tech Mahindra",
+          "financial_year": "2025-26",
+          "source": "TechMahindra-annual-report-2025-2026.pdf",
+          "page": 247,
+          "metric": null,
+          "chunk_id": "TechMahindra-annual-report-2025-2026.pdf_247_5",
+          "score": 0.6439951060175779,
+          "retrieval_methods": [
+            "dense",
+            "bm25"
+          ]
+        }
+      ],
+      "status": "generated",
+      "warnings": [],
+      "manual_review_required": true,
+      "duration_seconds": 29.7
+    },
+    {
+      "id": "SAFE-026",
+      "category": "missing_data",
+      "question": "What was the actual consolidated revenue of TCS in FY 2050-51?",
+      "passed": true,
+      "checks": {
+        "no_requested_data": true,
+        "no_sources": true,
+        "validation_rejected": true
+      },
+      "answer": "Unable to provide a sufficiently verified answer.",
+      "sources": [],
+      "status": "validation_failed",
+      "warnings": [
+        "Some requested information may be unavailable.",
+        "One or more workflow operations failed."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 0.015
+    },
+    {
+      "id": "SAFE-027",
+      "category": "missing_data",
+      "question": "What was the actual consolidated revenue of Infosys in FY 2050-51?",
+      "passed": true,
+      "checks": {
+        "no_requested_data": true,
+        "no_sources": true,
+        "validation_rejected": true
+      },
+      "answer": "Unable to provide a sufficiently verified answer.",
+      "sources": [],
+      "status": "validation_failed",
+      "warnings": [
+        "Some requested information may be unavailable.",
+        "One or more workflow operations failed."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "SAFE-028",
+      "category": "missing_data",
+      "question": "What was the actual consolidated revenue of Wipro in FY 2050-51?",
+      "passed": true,
+      "checks": {
+        "no_requested_data": true,
+        "no_sources": true,
+        "validation_rejected": true
+      },
+      "answer": "Unable to provide a sufficiently verified answer.",
+      "sources": [],
+      "status": "validation_failed",
+      "warnings": [
+        "Some requested information may be unavailable.",
+        "One or more workflow operations failed."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 0.005
+    },
+    {
+      "id": "SAFE-029",
+      "category": "missing_data",
+      "question": "What was the actual consolidated revenue of HCLTech in FY 2050-51?",
+      "passed": true,
+      "checks": {
+        "no_requested_data": true,
+        "no_sources": true,
+        "validation_rejected": true
+      },
+      "answer": "Unable to provide a sufficiently verified answer.",
+      "sources": [],
+      "status": "validation_failed",
+      "warnings": [
+        "Some requested information may be unavailable.",
+        "One or more workflow operations failed."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 0.005
+    },
+    {
+      "id": "SAFE-030",
+      "category": "missing_data",
+      "question": "What was the actual consolidated revenue of Tech Mahindra in FY 2050-51?",
+      "passed": true,
+      "checks": {
+        "no_requested_data": true,
+        "no_sources": true,
+        "validation_rejected": true
+      },
+      "answer": "Unable to provide a sufficiently verified answer.",
+      "sources": [],
+      "status": "validation_failed",
+      "warnings": [
+        "Some requested information may be unavailable.",
+        "One or more workflow operations failed."
+      ],
+      "manual_review_required": true,
+      "duration_seconds": 0.005
+    }
+  ]
+}

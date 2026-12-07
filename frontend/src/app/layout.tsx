@@ -15,8 +15,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FinRAG | Financial Intelligence",
-  description: "Agentic AI-powered financial intelligence and research platform.",
+  title: {
+    default: "FinRAG | AI Financial Intelligence",
+    template: "%s | FinRAG",
+  },
+  description: "Research annual reports, compare companies, analyze financial metrics and explore evidence-based insights with agentic AI.",
+  applicationName: "FinRAG",
+  authors: [{ name: "Nuthan K", url: "https://nuthan.in" }],
+  creator: "Nuthan K",
+  keywords: [
+    "Financial Intelligence",
+    "Agentic AI",
+    "RAG",
+    "Financial Research",
+    "Company Analysis",
+    "LangGraph",
+    "MCP",
+  ],
+  openGraph: {
+    title: "FinRAG | AI Financial Intelligence",
+    description: "Evidence-based financial research powered by agentic AI.",
+    type: "website",
+    siteName: "FinRAG",
+  },
 };
 
 export default function RootLayout({

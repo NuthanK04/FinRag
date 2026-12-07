@@ -1,4 +1,7 @@
 import re
+from app.core.cache import TTLCache
+
+bm25_index_cache = TTLCache(max_size=5, ttl=900)
 
 from rank_bm25 import BM25Okapi
 
@@ -106,25 +109,36 @@ class BM25Search:
         financial_year=None
     ):
 
-        documents = self.load_documents(
-            company=company,
-            financial_year=financial_year
-        )
-
-        if not documents:
-            return []
-
-        corpus = [
-            self.tokenize(doc["text"])
-            for doc in documents
-        ]
-
         query_tokens = self.tokenize(question)
 
         if not query_tokens:
             return []
 
-        bm25 = BM25Okapi(corpus)
+        cache_key = (company, financial_year)
+        cached = bm25_index_cache.get(cache_key)
+
+        if cached is None:
+            documents = self.load_documents(
+                company=company,
+                financial_year=financial_year
+            )
+
+            if not documents:
+                return []
+
+            corpus = [
+                self.tokenize(doc["text"])
+                for doc in documents
+            ]
+
+            bm25 = BM25Okapi(corpus)
+
+            bm25_index_cache.set(
+                cache_key,
+                (documents, bm25)
+            )
+        else:
+            documents, bm25 = cached
 
         scores = bm25.get_scores(query_tokens)
 

@@ -1,3 +1,4 @@
+import { backendFetch } from "@/lib/server/backend-fetch";
 import { NextResponse } from "next/server";
 
 export async function GET(
@@ -15,7 +16,7 @@ export async function GET(
       if (value) headers.set(name, value);
     }
 
-    const upstream = await fetch(
+    const upstream = await backendFetch(
       `${base}/api/v1/documents/${encodeURIComponent(filename)}/pdf`,
       {
         headers,

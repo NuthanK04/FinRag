@@ -1,71 +1,106 @@
 "use client";
 
 import { useState } from "react";
-import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { Menu, X, Sparkles, LayoutDashboard } from "lucide-react";
-import { ThemeSwitcher } from "@/components/layout/theme-switcher";
-import { Logo } from "@/components/branding/logo";
-
-const pageNames: Record<string, string> = {
-  "/": "AI Research",
-  "/research": "AI Research",
-  "/overview": "Overview",
-  "/companies": "Companies",
-  "/compare": "Compare",
-  "/reports": "Reports",
-  "/history": "History",
-};
+import { usePathname, useRouter } from "next/navigation";
+import { Menu, X, Plus } from "lucide-react";
+import { useTheme } from "next-themes";
+import { navigation, isActiveRoute } from "@/lib/navigation";
 
 export function Header() {
   const pathname = usePathname();
+  const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
+  const { setTheme } = useTheme();
+
+  const activePage = navigation.find(
+    (item) => isActiveRoute(pathname, item.href)
+  );
+
+  function newResearch() {
+    setMenuOpen(false);
+    router.push(`/?session=${crypto.randomUUID()}`);
+  }
 
   return (
-    <header className="sticky top-0 z-30 border-b bg-background/95 backdrop-blur">
-      <div className="flex h-16 items-center justify-between gap-3 px-4 md:px-8">
-        <div className="flex items-center gap-3 lg:hidden">
+    <header className="sticky top-0 z-40 border-b bg-background/95 backdrop-blur">
+      <div className="flex h-16 items-center justify-between gap-3 px-4 md:px-6">
+        <div className="flex min-w-0 items-center gap-3">
           <button
-            type="button"
-            aria-label="Toggle navigation"
-            aria-expanded={menuOpen}
             onClick={() => setMenuOpen(!menuOpen)}
-            className="rounded-lg border p-2"
+            aria-label={menuOpen ? "Close navigation" : "Open navigation"}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
+            className="rounded-lg border p-2 hover:bg-accent lg:hidden"
           >
             {menuOpen ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
-          <Link href="/" className="font-semibold">FinRAG</Link>
-        </div>
 
-        <div className="hidden items-center gap-2 text-sm lg:flex">
-          <span className="text-muted-foreground">Workspace</span>
-          <span className="text-muted-foreground">/</span>
-          <span className="font-medium">
-            {pageNames[pathname] ?? "Workspace"}
+          <span className="truncate text-sm font-semibold">
+            {activePage?.label ?? "FinRAG"}
           </span>
         </div>
 
-        <div className="flex items-center gap-3">
-          <ThemeSwitcher />
-          <div className="hidden size-9 items-center justify-center rounded-full bg-accent text-sm font-semibold text-accent-foreground sm:flex">
+        <div className="flex shrink-0 items-center gap-3">
+          <select
+            aria-label="Appearance theme"
+            defaultValue=""
+            onChange={(event) => {
+              setTheme(event.target.value);
+              event.target.value = "";
+            }}
+            className="rounded-lg border bg-background px-2 py-2 text-xs"
+          >
+            <option value="" disabled>Theme</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="system">System</option>
+          </select>
+
+          <Link
+            href="/settings"
+            aria-label="Application settings"
+            className="flex size-9 items-center justify-center rounded-full bg-primary/10 text-xs font-semibold text-primary"
+          >
             NK
-          </div>
+          </Link>
         </div>
       </div>
 
       {menuOpen && (
-        <nav className="space-y-2 border-t bg-card p-4 lg:hidden">
-          <div className="mb-4">
-            <Logo />
-          </div>
-          <Link href="/" onClick={() => setMenuOpen(false)} className="flex items-center gap-3 rounded-lg p-3 hover:bg-accent">
-            <Sparkles className="size-4" />
-            AI Research
-          </Link>
-          <Link href="/overview" onClick={() => setMenuOpen(false)} className="flex items-center gap-3 rounded-lg p-3 hover:bg-accent">
-            <LayoutDashboard className="size-4" />
-            Overview
-          </Link>
+        <nav
+          id="mobile-navigation"
+          aria-label="Mobile navigation"
+          className="max-h-[75dvh] space-y-2 overflow-y-auto border-t bg-background p-4 lg:hidden"
+        >
+          <button
+            onClick={newResearch}
+            className="mb-3 flex w-full items-center justify-center gap-2 rounded-lg bg-primary p-3 text-sm text-primary-foreground"
+          >
+            <Plus className="size-4" />
+            New Research
+          </button>
+
+          {navigation.map((item) => {
+            const active = isActiveRoute(pathname, item.href);
+
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setMenuOpen(false)}
+                aria-current={active ? "page" : undefined}
+                className={`flex items-center gap-3 rounded-lg p-3 text-sm ${
+                  active
+                    ? "bg-accent font-medium text-accent-foreground"
+                    : "text-muted-foreground hover:bg-accent"
+                }`}
+              >
+                <item.icon className="size-5" />
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
       )}
     </header>

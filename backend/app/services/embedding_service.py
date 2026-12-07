@@ -1,6 +1,7 @@
 import httpx
 
 from app.core.config import settings
+from app.core.cache import embedding_cache
 
 
 class EmbeddingService:
@@ -31,9 +32,24 @@ class EmbeddingService:
         text: str
     ) -> list[float]:
 
+        cache_key = (
+            settings.OLLAMA_BASE_URL,
+            settings.EMBEDDING_MODEL,
+            text
+        )
+
+        cached = embedding_cache.get(cache_key)
+
+        if cached is not None:
+            return list(cached)
+
         embeddings = await self.generate_embeddings([text])
 
-        return embeddings[0]
+        vector = embeddings[0]
+
+        embedding_cache.set(cache_key, tuple(vector))
+
+        return vector
 
 
 embedding_service = EmbeddingService()

@@ -105,6 +105,24 @@ class SupervisorAgent:
             )
         )
 
+        # Qualitative growth routing
+        qualitative_growth = any(
+            phrase in question.lower()
+            for phrase in (
+                "growth opportunities",
+                "growth prospects",
+                "expansion opportunities",
+            )
+        )
+        explicit_calculation = any(
+            phrase in question.lower()
+            for phrase in ("growth rate", "growth percentage", "calculate growth")
+        )
+
+        if qualitative_growth and not metrics and intent != "financial_calculation" and not explicit_calculation:
+            financial_required = False
+
+
         risk_required = (
             intent == "risk_analysis"
             or self.contains_keyword(

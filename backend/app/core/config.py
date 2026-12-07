@@ -4,6 +4,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     APP_NAME: str = "FinRAG"
+    FINRAG_API_KEY: str = ""
+    FINRAG_REQUIRE_API_KEY: bool = False
+
     APP_VERSION: str = "1.0.0"
 
     OLLAMA_BASE_URL: str = "http://localhost:11434"

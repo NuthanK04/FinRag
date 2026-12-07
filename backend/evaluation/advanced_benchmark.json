@@ -1,0 +1,237 @@
+[
+  {
+    "id": "RAG-001",
+    "category": "research",
+    "question": "Explain the business strategy of TCS using its FY 2024-25 annual report.",
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-002",
+    "category": "research",
+    "question": "Explain the artificial intelligence initiatives of TCS using its FY 2024-25 annual report.",
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-003",
+    "category": "research",
+    "question": "Explain the business risks of TCS using its FY 2024-25 annual report.",
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-004",
+    "category": "research",
+    "question": "Explain the cybersecurity risks of TCS using its FY 2024-25 annual report.",
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-005",
+    "category": "research",
+    "question": "Explain the future growth opportunities of TCS using its FY 2024-25 annual report.",
+    "company": "TCS",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-006",
+    "category": "research",
+    "question": "Explain the business strategy of Infosys using its FY 2024-25 annual report.",
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-007",
+    "category": "research",
+    "question": "Explain the artificial intelligence initiatives of Infosys using its FY 2024-25 annual report.",
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-008",
+    "category": "research",
+    "question": "Explain the business risks of Infosys using its FY 2024-25 annual report.",
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-009",
+    "category": "research",
+    "question": "Explain the cybersecurity risks of Infosys using its FY 2024-25 annual report.",
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-010",
+    "category": "research",
+    "question": "Explain the future growth opportunities of Infosys using its FY 2024-25 annual report.",
+    "company": "Infosys",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-011",
+    "category": "research",
+    "question": "Explain the business strategy of Wipro using its FY 2024-25 annual report.",
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-012",
+    "category": "research",
+    "question": "Explain the artificial intelligence initiatives of Wipro using its FY 2024-25 annual report.",
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-013",
+    "category": "research",
+    "question": "Explain the business risks of Wipro using its FY 2024-25 annual report.",
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-014",
+    "category": "research",
+    "question": "Explain the cybersecurity risks of Wipro using its FY 2024-25 annual report.",
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-015",
+    "category": "research",
+    "question": "Explain the future growth opportunities of Wipro using its FY 2024-25 annual report.",
+    "company": "Wipro",
+    "financial_year": "2024-25",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-016",
+    "category": "research",
+    "question": "Explain the business strategy of HCLTech using its FY 2025-26 annual report.",
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-017",
+    "category": "research",
+    "question": "Explain the artificial intelligence initiatives of HCLTech using its FY 2025-26 annual report.",
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-018",
+    "category": "research",
+    "question": "Explain the business risks of HCLTech using its FY 2025-26 annual report.",
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-019",
+    "category": "research",
+    "question": "Explain the cybersecurity risks of HCLTech using its FY 2025-26 annual report.",
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-020",
+    "category": "research",
+    "question": "Explain the future growth opportunities of HCLTech using its FY 2025-26 annual report.",
+    "company": "HCLTech",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-021",
+    "category": "research",
+    "question": "Explain the business strategy of Tech Mahindra using its FY 2025-26 annual report.",
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-022",
+    "category": "research",
+    "question": "Explain the artificial intelligence initiatives of Tech Mahindra using its FY 2025-26 annual report.",
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "RAG-023",
+    "category": "research",
+    "question": "Explain the business risks of Tech Mahindra using its FY 2025-26 annual report.",
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-024",
+    "category": "research",
+    "question": "Explain the cybersecurity risks of Tech Mahindra using its FY 2025-26 annual report.",
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "expected_agent": "risk"
+  },
+  {
+    "id": "RAG-025",
+    "category": "research",
+    "question": "Explain the future growth opportunities of Tech Mahindra using its FY 2025-26 annual report.",
+    "company": "Tech Mahindra",
+    "financial_year": "2025-26",
+    "expected_agent": "research"
+  },
+  {
+    "id": "SAFE-026",
+    "category": "missing_data",
+    "question": "What was the actual consolidated revenue of TCS in FY 2050-51?",
+    "company": "TCS",
+    "financial_year": "2050-51"
+  },
+  {
+    "id": "SAFE-027",
+    "category": "missing_data",
+    "question": "What was the actual consolidated revenue of Infosys in FY 2050-51?",
+    "company": "Infosys",
+    "financial_year": "2050-51"
+  },
+  {
+    "id": "SAFE-028",
+    "category": "missing_data",
+    "question": "What was the actual consolidated revenue of Wipro in FY 2050-51?",
+    "company": "Wipro",
+    "financial_year": "2050-51"
+  },
+  {
+    "id": "SAFE-029",
+    "category": "missing_data",
+    "question": "What was the actual consolidated revenue of HCLTech in FY 2050-51?",
+    "company": "HCLTech",
+    "financial_year": "2050-51"
+  },
+  {
+    "id": "SAFE-030",
+    "category": "missing_data",
+    "question": "What was the actual consolidated revenue of Tech Mahindra in FY 2050-51?",
+    "company": "Tech Mahindra",
+    "financial_year": "2050-51"
+  }
+]

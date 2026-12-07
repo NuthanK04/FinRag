@@ -40,3 +40,16 @@ htmlcov/
 coverage.xml
 __pycache__/
 *.pyc
+*.bak
+*.pre_growth_fix
+datasets/qdrant_storage/
+*.log
+evaluation/retry/
+
+# Docker and dataset backups
+.env.docker
+datasets/qdrant_backup*/
+datasets/backups/
+datasets/archive/
+datasets/processed/
+*.pre_documents

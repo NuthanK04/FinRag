@@ -1,3 +1,4 @@
+import { backendFetch } from "@/lib/server/backend-fetch";
 import "server-only";
 import { NextResponse } from "next/server";
 
@@ -10,7 +11,7 @@ export async function proxyBackend(
   timeout = 30000
 ) {
   try {
-    const response = await fetch(`${API_URL}${endpoint}`, {
+    const response = await backendFetch(`${API_URL}${endpoint}`, {
       ...options,
       headers: {
         "Content-Type": "application/json",

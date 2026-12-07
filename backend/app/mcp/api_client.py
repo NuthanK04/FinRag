@@ -1,4 +1,5 @@
 import httpx
+from app.core.config import settings
 
 from app.mcp.config import mcp_config
 
@@ -16,7 +17,10 @@ class FinRAGAPIClient:
 
         try:
             async with httpx.AsyncClient(
-                timeout=mcp_config.REQUEST_TIMEOUT
+                timeout=mcp_config.REQUEST_TIMEOUT,
+                headers={
+                    "X-FinRAG-API-Key": settings.FINRAG_API_KEY
+                }
             ) as client:
 
                 response = await client.request(
